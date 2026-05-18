@@ -20,7 +20,7 @@ export const WhatsAppFloating = () => {
   }, []);
 
   return (
-    <div className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 flex items-end gap-3">
+    <div className="fixed bottom-20 right-5 sm:bottom-24 sm:right-6 z-50 flex items-end gap-3">
       <AnimatePresence>
         {showTip && (
           <motion.div
