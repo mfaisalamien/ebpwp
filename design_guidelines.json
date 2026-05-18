@@ -1,0 +1,101 @@
+{
+  "theme": "light",
+  "archetype": "Archetype 1 (Organic & Earthy / Luxury blend)",
+  "vibe": "Professional, organized, Kekeluargaan (warm & friendly), elegant minimalist",
+  "colors": {
+    "background": "40 50% 98%", 
+    "foreground": "0 0% 20%", 
+    "primary": "46 65% 52%", 
+    "primary_foreground": "0 0% 100%",
+    "muted": "40 20% 90%",
+    "muted_foreground": "0 0% 40%",
+    "border": "46 30% 85%",
+    "card": "0 0% 100%",
+    "card_foreground": "0 0% 20%",
+    "popover": "0 0% 100%",
+    "popover_foreground": "0 0% 20%"
+  },
+  "typography": {
+    "font_family": {
+      "heading": "'Playfair Display', serif",
+      "body": "'Montserrat', sans-serif"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.1]",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl tracking-tight",
+      "h3": "text-2xl sm:text-3xl",
+      "body": "text-base leading-relaxed text-charcoal",
+      "overline": "text-sm uppercase tracking-[0.2em] font-semibold text-primary"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing, high use of negative space, elegant breathing room.",
+    "grid_system": "Bento Grid Mode A (Asymmetrical) for Portfolio; centered elegant layouts for Hero and Testimonials.",
+    "padding_scale": "Use p-8, p-12, p-16, p-24, p-32 heavily for sections.",
+    "alignment": "Optical alignment, balanced asymmetry for features, centered elegance for headers."
+  },
+  "surface_strategies": {
+    "cards": "Subtle shadow (shadow-sm), minimal 1px border of soft gold (border-primary/20), flat white background.",
+    "navigation": "Crystal Glassmorphism (backdrop-blur-md bg-white/70) if sticky, or solid soft cream bg.",
+    "buttons": "Champagne gold primary buttons with white text. Elegant hover states (slight lift -translate-y-1, shadow-lg, hover:bg-primary/90)."
+  },
+  "animations": {
+    "hover": "Smooth translate and shadow increase. transition-all duration-300 ease-out.",
+    "scroll": "Fade in and slight slide up for sections using framer-motion.",
+    "micro_interactions": "Image zoom on hover in portfolio (overflow-hidden on container, scale-105 on image hover)."
+  },
+  "icons": "lucide-react (default) with thin stroke-width (1.5 or 1)",
+  "components_needed": [
+    "lucide-react",
+    "framer-motion"
+  ],
+  "image_urls": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1683238085829-f571c9097d66?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwyfHxlbGVnYW50JTIwd2VkZGluZyUyMGNvdXBsZSUyMHBvcnRyYWl0fGVufDB8fHx8MTc3OTA3OTI4N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Elegant bride and groom embracing, ideal for hero section overlay."
+    },
+    "portfolio": [
+      {
+        "url": "https://images.unsplash.com/photo-1677768061409-3d4fbd0250d1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHx3ZWRkaW5nJTIwcmVjZXB0aW9uJTIwZGVjb3IlMjBzZXR1cHxlbnwwfHx8fDE3NzkwNzkyODd8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Formal dinner setup"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1583939413139-19eeeb3a198c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHw0fHxpbnRpbWF0ZSUyMHdlZGRpbmclMjBjZXJlbW9ueXxlbnwwfHx8fDE3NzkwNzkyODd8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Intimate ceremony under trees"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1723832348140-a2d9eb1753b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHw0fHx3ZWRkaW5nJTIwcmVjZXB0aW9uJTIwZGVjb3IlMjBzZXR1cHxlbnwwfHx8fDE3NzkwNzkyODd8MA&ixlib=rb-4.1.0&q=85",
+        "description": "White tablecloth and chandelier"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1576694667642-6f289dd54187?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxpbnRpbWF0ZSUyMHdlZGRpbmclMjBjZXJlbW9ueXxlbnwwfHx8fDE3NzkwNzkyODd8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Newly wed couple on isle"
+      }
+    ],
+    "testimonials": [
+       {
+        "url": "https://images.unsplash.com/photo-1770582071285-e5d2ef206180?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHw0fHxlbGVnYW50JTIwd2VkZGluZyUyMGNvdXBsZSUyMHBvcnRyYWl0fGVufDB8fHx8MTc3OTA3OTI4N3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Happy couple 1"
+       },
+       {
+        "url": "https://images.unsplash.com/photo-1765292783735-9ec7213b1df1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwzfHxlbGVnYW50JTIwd2VkZGluZyUyMGNvdXBsZSUyMHBvcnRyYWl0fGVufDB8fHx8MTc3OTA3OTI4N3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Happy couple 2"
+       }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Ensure all interactive and key informational elements have `data-testid` attributes.",
+    "Implement language toggle (ID/EN) using React state. Maintain text mappings for translation toggle.",
+    "Floating WhatsApp button must use `fixed bottom-6 right-6 z-50` with a WhatsApp icon and pulse animation.",
+    "All CTAs must open WhatsApp with pre-filled message: 'Halo Eko Babang Project, saya tertarik untuk konsultasi rencana pernikahan saya. Bisa dibantu?' (Use wa.me/6282267109720?text=...)",
+    "Use pure HTML/Tailwind for layouts and Framer Motion for scroll reveals (fade-in, slide-up).",
+    "Add Google Fonts imports for 'Playfair Display' and 'Montserrat' in index.css.",
+    "Use a text-based logo 'Eko Babang Project' styled elegantly with Playfair Display.",
+    "Update tailwind.config.js to use the HSL values from the colors section for background, foreground, primary, etc.",
+    "Hero section: Overlay must be subtle (max bg-black/40) so the background image remains visible.",
+    "Do not use default Shadcn borders for everything. Rely on generous spacing and minimal 1px borders of soft gold for separation.",
+    "Create 3 Services Cards: Paket Akad, Intimate Wedding, Full Wedding Organizer.",
+    "Create a 'Why Choose Us' section with 3 highlights (Professional Team, Flexible Budget, Detail-Oriented).",
+    "Create a Footer with Instagram and TikTok links, plus contact info."
+  ]
+}
